@@ -1,0 +1,52 @@
+{
+  "name": "bb-plugin-next-reply",
+  "version": "0.2.0",
+  "description": "Guesses your next message to the agent and puts it in the box with Space.",
+  "license": "MIT",
+  "author": "Dmitrii Malakhov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malakhov-dmitrii/bb-plugin-next-reply.git"
+  },
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "composer",
+    "autocomplete",
+    "suggestions",
+    "productivity"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Next Reply",
+    "description": "Read the thread, guess what you will tell the agent next, and put it in the message box with Space.",
+    "branding": {
+      "icon": "Lightbulb"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "thread-content",
+    "screenshots": [
+      "./screenshots/suggestion.png"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test prompt.test.ts",
+    "build": "bb plugin build ."
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
