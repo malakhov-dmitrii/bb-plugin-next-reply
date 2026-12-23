@@ -2,6 +2,10 @@
 
 A [bb](https://getbb.app) plugin. When an agent ends its turn, Claude reads the thread and guesses your next message. The guess is one line above the message box: press Space in the empty box to insert it, then edit and send it yourself.
 
+![An agent ends its turn, a guess of your reply appears above the message box, Space inserts it, and you send it](screenshots/demo.gif)
+
+*Recorded with made-up data; the agent's answers and the guesses are scripted.*
+
 ## Install
 
 ```sh
