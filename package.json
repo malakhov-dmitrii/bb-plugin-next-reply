@@ -24,7 +24,7 @@
     "name": "Next Reply",
     "description": "Read the thread, guess what you will tell the agent next, and put it in the message box with Space.",
     "branding": {
-      "icon": "Lightbulb"
+      "icon": "./assets/icon.svg"
     },
     "server": "./server.ts",
     "app": "./app.tsx"
